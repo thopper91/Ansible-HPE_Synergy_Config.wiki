@@ -11,6 +11,6 @@ Here I will upload any required documentation to help with the environment setup
 
 _**Text Editors**_
 
-[Atom](../Atom)
+[Atom](../wiki/Atom)
 
 [Microsoft Visual Studio Code](../wiki/Microsoft-Visual-Studio-Code)
