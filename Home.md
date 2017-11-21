@@ -1,5 +1,9 @@
 Welcome to the Ansible-HPE_Synergy_Config wiki!
+Here I will upload any required documentation to help with the environment setup and so forth
 
+[Required SDKs, tools and environment variables](../wiki/Required-SDKs,-Tools-and-Environment-Variables)
+
+[Ansible folder and file structure](../wiki/Ansible-Structure---Folder-and-Files)
 
 _**Text Editors**_
 
