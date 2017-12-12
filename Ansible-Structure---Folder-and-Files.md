@@ -32,7 +32,7 @@ Within this file, multiple hosts and groups of hosts can be added. They hold all
 127.0.0.1 ansible_connection=local
 ```
 ## VARIABLES:
-If needing a variable file, ensure a 'vars' folder has been created in each folder on the same level as the 'tasks' folder. The actual variable file used for this repository has not been uploaded for security reasons, however an example for how the variable file can be setup is here:
+There should be a variable folder for aech individual role. Its best practice to also potentially have a 'secrets' variable file which will hold all important login details. This could also be part of a group_vars folder aswell. An example for how the variable file can be setup is here:
 ```yml
 Server_Profile_Name: 'Test Profile'
 Serv_b1: 'Server Bay 1'
