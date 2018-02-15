@@ -3,14 +3,9 @@
 Welcome to the Ansible-HPE_Synergy_Config wiki!
 Here I will upload any required documentation to help with the environment setup and so forth
 
-[Required SDKs, tools and environment variables](../wiki/Required-SDKs,-Tools-and-Environment-Variables)
-
-[Ansible folder and file structure](../wiki/Ansible-Structure---Folder-and-Files)
-
-
-
-_**Text Editors**_
-
-[Atom](../wiki/Atom)
-
-[Microsoft Visual Studio Code](../wiki/Microsoft-Visual-Studio-Code)
+* [Lessons Learned](../wiki/Lessons-Learned)
+  * [Required SDKs, tools and environment variables](../wiki/Required-SDKs,-Tools-and-Environment-Variables)
+  * [Ansible folder and file structure](../wiki/Ansible-Structure---Folder-and-Files)
+  * [Text Editors](../wiki/Text-Editors)
+    * [Atom](../wiki/Atom)
+    * [Microsoft Visual Studio Code](../wiki/Microsoft-Visual-Studio-Code)
